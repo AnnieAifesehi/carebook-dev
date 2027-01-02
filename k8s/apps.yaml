@@ -308,7 +308,7 @@ spec:
               value: /tmp
           volumeMounts:
             - name: next-cache
-              mountPath: /app/.next/cache
+              mountPath: /srv/.next/cache
           startupProbe:
             httpGet:
               path: /
